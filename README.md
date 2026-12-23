@@ -5,9 +5,9 @@
 
 # Hi 👋, I'm Chirag Sharma
 
-I build software that helps people search manuals, route complaints and explore data. I’m studying **Information Technology (AI) at MITS Gwalior**, graduating in **2027**.
+I build tools for searching technical manuals, routing complaints and exploring public data. I’m a **B.Tech IT (AI) student at MITS Gwalior** looking for opportunities in applied AI, data engineering and software development.
 
-Open to internships and entry-level roles in **AI/ML, data engineering and software development**.
+<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) at MITS Gwalior · Class of 2027 · Open to internships and entry-level roles">
 
 [Email me](mailto:cs7112003@gmail.com) · [Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
 
@@ -84,20 +84,27 @@ Open to internships and entry-level roles in **AI/ML, data engineering and softw
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, SQL, TypeScript, JavaScript, Java |
-| Machine learning | scikit-learn, OpenCV, pandas, NumPy |
-| Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
-| APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
-| Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
-| Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
+| 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
+| 🧠 Machine learning | scikit-learn, OpenCV, pandas, NumPy |
+| 🎙️ Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
+| 🗄️ APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
+| 🎨 Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
+| 🛠️ Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
 
 ## My journey
+
+<img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech at MITS Gwalior · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
+
+<details>
+<summary>Read the timeline</summary>
 
 **2023** · Started my B.Tech at MITS Gwalior<br>
 **Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
 **BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
 **Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
 **2027** · Expected graduation
+
+</details>
 
 ## Contribution City
 
@@ -115,6 +122,8 @@ Each plot covers seven days. Read left to right, starting with the back row. Fla
 ## Public projects
 
 <!-- RECENT:START -->
+**17 active days** · Current streak within this window · **2d**
+
 **17 projects** · 0 stars · 0 forks
 
 Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1

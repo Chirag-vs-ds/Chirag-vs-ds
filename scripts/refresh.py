@@ -94,8 +94,8 @@ def player(repo):
     body += '<path d="M93 87L33 48A71 71 0 0 1 55 27ZM93 87l60 39a71 71 0 0 1-22 21Z" fill="#a2b3ff" opacity=".16"/>'
     body += '<circle cx="93" cy="87" r="28" fill="#b094ff"/><path d="M93 87V59a28 28 0 0 1 28 28Z" fill="#64edd8"/><circle cx="93" cy="87" r="5" fill="#0e1531"/></g>'
     body += text(192, 39, "LATEST PUSH    /    " + repo["pushed_at"][:10], 17, "#74e8d9")
-    body += text(190, 83, clip(title, 26), 33, "#ffffff", 700)
-    body += text(192, 117, clip(description, 52), 18, "#d6dcf4", 400)
+    body += text(190, 83, clip(title, 24), 32, "#ffffff", 700)
+    body += text(192, 117, clip(description, 52), 17, "#d6dcf4", 400)
     body += text(192, 148, clip(stack, 42), 18, "#c3adff")
     for i in range(19):
         h = 11 + round(abs(math.sin(i * 1.16)) * 51)
@@ -112,6 +112,17 @@ def groups(days):
     for i in range(52):
         first = start + timedelta(weeks=i)
         yield first, sum(days[first+timedelta(days=j)] for j in range(7))
+
+
+def active_streak(days):
+    """Count consecutive active days through today or yesterday in this window."""
+    end = max(days)
+    if days[end] == 0:
+        end -= timedelta(days=1)
+    count = 0
+    while days.get(end - timedelta(days=count), 0):
+        count += 1
+    return count
 
 
 def city(weeks, light):
@@ -177,9 +188,11 @@ def generate(source, data, days, initial=False):
                'Each plot covers seven days. Read left to right, starting with the back row. '
                'Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.')
     source = replace_block(source, "CITY", summary)
+    summary_days = f"**{sum(n > 0 for n in days.values())} active days** · Current streak within this window · **{active_streak(days)}d**"
     languages = Counter(r["language"] for r in repos if r["name"] != "prepai-study-platform" and r["language"])
     langs = " · ".join(f"{safe(k)} {v}" for k, v in languages.most_common())
-    recent = [f'**{len(repos)} projects** · {sum(r["stargazers_count"] for r in repos)} stars · {sum(r["forks_count"] for r in repos)} forks',
+    project_label = "project" if len(repos) == 1 else "projects"
+    recent = [summary_days, "", f'**{len(repos)} {project_label}** · {sum(r["stargazers_count"] for r in repos)} stars · {sum(r["forks_count"] for r in repos)} forks',
               '', 'Primary languages by repository count · '+langs, '',
               '<sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>',
               '', '### Latest pushes', '', '| Project | What it does | Pushed (UTC) |', '| --- | --- | --- |']

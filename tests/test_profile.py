@@ -34,7 +34,7 @@ class ProfileTests(TestCase):
         data = [REPO, dict(REPO, name=app.USER), dict(REPO, name="hidden", private=True),
                 dict(REPO, name="unused", archived=True), dict(REPO, name="copy", fork=True)]
         output = app.generate(README, data, DAYS)
-        self.assertIn("1 projects", output["README.md"])
+        self.assertIn("1 project", output["README.md"])
         self.assertNotIn("<test>", output["README.md"])
         self.assertNotIn("<test>", output["assets/vinyl.svg"])
 
@@ -49,6 +49,13 @@ class ProfileTests(TestCase):
         for broken in (README * 2, README.replace("PLAYER:START", "oops")):
             with self.assertRaises(ValueError):
                 app.generate(broken, [REPO], DAYS)
+
+    def test_streak_counts_yesterday_if_today_is_quiet(self):
+        today = max(DAYS)
+        days = {today-timedelta(i): n for i, n in enumerate([0, 1, 2, 0, 4])}
+        self.assertEqual(app.active_streak(days), 2)
+        days[today] = 3
+        self.assertEqual(app.active_streak(days), 3)
 
     def test_weekly_totals(self):
         weeks = list(app.groups(DAYS))
