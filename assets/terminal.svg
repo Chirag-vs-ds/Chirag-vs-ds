@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 518" width="686" height="518" font-family="Arial, Liberation Sans, sans-serif" font-weight="700">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 390" width="686" height="390" font-family="Arial, Liberation Sans, sans-serif" font-weight="700">
 <title>Hi 👋, I'm Chirag Sharma</title>
 <desc>Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.</desc>
-<rect width="686" height="518" rx="18" fill="#0d1117"/>
+<rect width="686" height="390" rx="18" fill="#0d1117"/>
 <defs>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2a4"/><stop offset=".58" stop-color="#ffcf4f"/><stop offset="1" stop-color="#e39725"/></linearGradient>
 </defs>
@@ -43,6 +43,4 @@
 <text clip-path="url(#p3l1)" x="229.37 263.31 289.45 315.59 341.73 354.78 383.49 412.2 438.34" y="353" font-size="47" fill="#61b9ed">Developer</text>
 <rect x="456.63" y="309" width="14" height="57" fill="#61b9ed" visibility="visible"><animate attributeName="x" values="229.37;229.37;263.31;289.45;315.59;341.73;354.78;383.49;412.2;438.34;456.63;456.63;438.34;412.2;383.49;354.78;341.73;315.59;289.45;263.31;229.37;229.37" keyTimes="0;0.8205;0.824;0.8275;0.831;0.8345;0.838;0.8415;0.845;0.8485;0.852;0.956;0.957393;0.958786;0.960179;0.961571;0.962964;0.964357;0.96575;0.967143;0.968536;1" calcMode="discrete" begin="-2.4s" dur="20s" repeatCount="indefinite"/><animate attributeName="visibility" values="hidden;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;visible;hidden" keyTimes="0;0.8205;0.824;0.8275;0.831;0.8345;0.838;0.8415;0.845;0.8485;0.852;0.956;0.957393;0.958786;0.960179;0.961571;0.962964;0.964357;0.96575;0.967143;0.968536;1" calcMode="discrete" begin="-2.4s" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.58;.59;1" dur=".96s" repeatCount="indefinite"/></rect>
 </g>
-<text x="343" y="433" text-anchor="middle" font-size="32" fill="#f8fafc">AI/ML Engineer · Data Engineering</text>
-<text x="343" y="485" text-anchor="middle" font-size="32" fill="#f8fafc">· Full-Stack Software Developer</text>
 </svg>

@@ -4,7 +4,9 @@
 
 <img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) · Class of 2027 · Open to internships and entry-level roles">
 
-[Email me](mailto:cs7112003@gmail.com) · [Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
+[Email me](mailto:cs7112003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chirag-sharma-743259375)
+
+[Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
 
 <!-- PLAYER:START -->
 <a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
@@ -141,5 +143,5 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
 
 <p align="center">
   <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing purple headphones"><br>
-  <a href="mailto:cs7112003@gmail.com">Email Chirag</a> · <a href="https://github.com/Chirag-vs-ds">GitHub</a>
+  <a href="mailto:cs7112003@gmail.com">Email Chirag</a> · <a href="https://www.linkedin.com/in/chirag-sharma-743259375">LinkedIn</a> · <a href="https://github.com/Chirag-vs-ds">GitHub</a>
 </p>
