@@ -1,18 +1,63 @@
+<img src="assets/banner.svg" width="100%" alt="A pixel-art neural network carrying pulses of light">
+
+<h1 align="center">Hi 👋, I'm Chirag Sharma</h1>
+<p align="center"><strong>AI/ML Engineer · Data Engineering · Full-Stack Software Developer</strong></p>
+<p align="center"><img src="assets/type.svg" width="510" alt="Building Real-World ML Systems"></p>
+
+<h2 align="center">About Me</h2>
+
+<img align="right" src="assets/orb.svg" width="36%" alt="Pixel-art Saturn with an orbiting moon">
+
+I'm a **B.Tech IT (Artificial Intelligence)** student based in Bhopal, graduating in **2027**.
+
+At **BHEL**, I worked on a search tool that helps people find answers in technical manuals and trace them back to the source pages.
+
+I like following a prediction all the way to the person who uses it. In [GrievanceAI](https://github.com/Chirag-vs-ds/GrievanceAI), that meant connecting a text classifier to a routing system and a dashboard for reviewing complaints.
+
+I'm open to **internships and entry-level roles** in AI/ML, data engineering and software development.
+
+<br clear="right">
+
+<h2 align="center">Connect</h2>
+
 <p align="center">
-  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
+  <a href="https://github.com/Chirag-vs-ds"><img src="assets/github.svg" width="118" alt="GitHub"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/chirag-sharma-743259375"><img src="assets/linkedin.svg" width="118" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:cs7112003@gmail.com"><img src="assets/gmail.svg" width="118" alt="Email Chirag"></a>
 </p>
 
-<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (Artificial Intelligence) · Class of 2027 · Open to internships and entry-level roles">
+<h2 align="center">Tech Stack</h2>
 
-[Email me](mailto:cs7112003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chirag-sharma-743259375)
+<p align="center">
+  <img src="assets/stack0.svg" width="542" alt="Python, scikit-learn, OpenCV, FastAPI, MySQL"><br>
+  <img src="assets/stack1.svg" width="542" alt="PostgreSQL, Docker, Git, TypeScript, JavaScript"><br>
+  <img src="assets/stack2.svg" width="542" alt="React, Next.js, Tailwind, Three.js, VS Code">
+</p>
 
-[Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
+<details>
+<summary>Explore my toolkit and animated workspace</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
+  <img width="100%" src="assets/studio-light.svg" alt="My toolkit · Python, SQL and TypeScript at the Midnight Developer Studio">
+</picture>
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, SQL, TypeScript, JavaScript, Java |
+| Machine learning | scikit-learn, OpenCV, pandas, NumPy |
+| Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
+| APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
+| Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
+| Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
+
+</details>
 
 <!-- PLAYER:START -->
 <a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
 <!-- PLAYER:END -->
 
-## Featured projects
+<h2 align="center">Featured Projects</h2>
 
 <table>
 <tr>
@@ -75,56 +120,14 @@
 
 </details>
 
-## What I work with
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
-  <img width="100%" src="assets/studio-light.svg" alt="My toolkit · Python, SQL and TypeScript at the Midnight Developer Studio">
-</picture>
-
-| Area | Tools |
-| --- | --- |
-| 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
-| 🧠 Machine learning | scikit-learn, OpenCV, pandas, NumPy |
-| 🎙️ Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
-| 🗄️ APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
-| 🎨 Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
-| 🛠️ Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
-
-## My journey
-
-<img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
-
-<details>
-<summary>Read the timeline</summary>
-
-**2023** · Started my B.Tech in IT (Artificial Intelligence)<br>
-**Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
-**BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
-**Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
-**2027** · Expected graduation
-
-</details>
-
-## Contribution City
-
-<!-- CITY:START -->
-**45 public commits on default branches** · 2025-12-25 to 2026-12-23
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
-  <img src="assets/city-light.svg" width="100%" alt="52 weeks of activity, grouped into four rows of 13 weeks">
-</picture>
-
-Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.
-<!-- CITY:END -->
-
-## Public projects
+<h2 align="center">GitHub Stats</h2>
 
 <!-- RECENT:START -->
-**17 active days** · Current streak within this window · **2d**
+| Active days | Current streak | Public projects | Stars | Forks |
+| :---: | :---: | :---: | :---: | :---: |
+| **17** | **2d** | **17 projects** | 0 | 0 |
 
-**17 projects** · 0 stars · 0 forks
+<sub>Activity from 2025-12-25 to 2026-12-23 based on public commits on default branches.</sub>
 
 Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1
 
@@ -141,7 +144,48 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
 | [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
 <!-- RECENT:END -->
 
+<h2 align="center">Contribution City</h2>
+
+<!-- CITY:START -->
+**45 public commits on default branches** · 2025-12-25 to 2026-12-23
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img src="assets/city-light.svg" width="100%" alt="Weekly activity graph and 52 weeks of towers, grouped into four rows of 13 weeks">
+</picture>
+
+Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, silver towers show 1–3 and blue towers show 4 or more. Height uses a capped logarithmic scale.
+<!-- CITY:END -->
+
+<h2 align="center">My Journey</h2>
+
+<img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
+
+<details>
+<summary>Read the timeline</summary>
+
+**2023** · Started my B.Tech in IT (Artificial Intelligence)<br>
+**Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
+**BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
+**Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
+**2027** · Expected graduation
+
+</details>
+
+<details>
+<summary>View my animated developer card</summary>
+
 <p align="center">
-  <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing purple headphones"><br>
+  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
+</p>
+
+<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (Artificial Intelligence) · Class of 2027 · Open to internships and entry-level roles">
+
+</details>
+
+<p align="center"><a href="https://github.com/Chirag-vs-ds?tab=repositories">Browse all repositories</a></p>
+
+<p align="center">
+  <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing silver headphones"><br>
   <a href="mailto:cs7112003@gmail.com">Email Chirag</a> · <a href="https://www.linkedin.com/in/chirag-sharma-743259375">LinkedIn</a> · <a href="https://github.com/Chirag-vs-ds">GitHub</a>
 </p>

@@ -26,8 +26,9 @@ class ProfileTests(TestCase):
     def test_deterministic_and_curated(self):
         first = app.generate(README, [REPO], DAYS)
         self.assertEqual(first, app.generate(first["README.md"], [REPO], DAYS))
-        for text in (README.split('## Featured projects')[1].split('## Contribution City')[0],
-                     README.split('<!-- RECENT:END -->')[1]):
+        for text in (README.split('<!-- PLAYER:START -->')[0],
+                     README.split('<h2 align="center">Featured Projects</h2>')[1].split('<!-- RECENT:START -->')[0],
+                     README.split('<!-- CITY:END -->')[1]):
             self.assertIn(text, first['README.md'])
 
     def test_filter_and_escape(self):
@@ -41,7 +42,7 @@ class ProfileTests(TestCase):
     def test_sort_and_limit(self):
         repos = [dict(REPO, name=f"fixture-{n}", pushed_at=f"2026-01-0{n}T00:00:00Z") for n in range(1, 8)]
         output = app.generate(README, repos, DAYS)["README.md"]
-        self.assertIn("fixture-7", output.split("## Featured projects")[0])
+        self.assertIn("fixture-7", output.split("<!-- PLAYER:END -->")[0])
         self.assertIn("fixture-3", output)
         self.assertNotIn("fixture-2", output)
 
