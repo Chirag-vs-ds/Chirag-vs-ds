@@ -4,7 +4,7 @@
 <p align="center"><strong>AI/ML Engineer · Data Engineering · Full-Stack Software Developer</strong></p>
 <p align="center"><img src="assets/type.svg" width="510" alt="Building Real-World ML Systems"></p>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" src="assets/orb.svg" width="36%" alt="Pixel-art Saturn with an orbiting moon">
 
@@ -18,19 +18,20 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 
 <br clear="right">
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/Chirag-vs-ds"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/chirag-sharma-743259375"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:cs7112003@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email Chirag"></a>
+  <a href="https://github.com/Chirag-vs-ds"><img src="assets/github.svg" width="118" alt="GitHub"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/chirag-sharma-743259375"><img src="assets/linkedin.svg" width="118" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:cs7112003@gmail.com"><img src="assets/gmail.svg" width="118" alt="Email Chirag"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sklearn,opencv,fastapi,mysql,postgres,docker,git&amp;perline=8" width="440" alt="Python, scikit-learn, OpenCV, FastAPI, MySQL, PostgreSQL, Docker, Git"><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,vscode&amp;perline=7" width="384" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js, VS Code">
+  <img src="assets/stack0.svg" width="542" alt="Python, scikit-learn, OpenCV, FastAPI, MySQL"><br>
+  <img src="assets/stack1.svg" width="542" alt="PostgreSQL, Docker, Git, TypeScript, JavaScript"><br>
+  <img src="assets/stack2.svg" width="542" alt="React, Next.js, Tailwind, Three.js, VS Code">
 </p>
 
 <details>
@@ -43,12 +44,12 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 
 | Area | Tools |
 | --- | --- |
-| 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
-| 🧠 Machine learning | scikit-learn, OpenCV, pandas, NumPy |
-| 🎙️ Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
-| 🗄️ APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
-| 🎨 Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
-| 🛠️ Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
+| Languages | Python, SQL, TypeScript, JavaScript, Java |
+| Machine learning | scikit-learn, OpenCV, pandas, NumPy |
+| Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
+| APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
+| Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
+| Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
 
 </details>
 
@@ -56,7 +57,7 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 <a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
 <!-- PLAYER:END -->
 
-## Featured projects
+<h2 align="center">Featured Projects</h2>
 
 <table>
 <tr>
@@ -119,7 +120,7 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 
 </details>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <!-- RECENT:START -->
 | Active days | Current streak | Public projects | Stars | Forks |
@@ -143,7 +144,7 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
 | [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
 <!-- RECENT:END -->
 
-## Contribution City
+<h2 align="center">Contribution City</h2>
 
 <!-- CITY:START -->
 **45 public commits on default branches** · 2025-12-25 to 2026-12-23
@@ -153,10 +154,10 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
   <img src="assets/city-light.svg" width="100%" alt="Weekly activity graph and 52 weeks of towers, grouped into four rows of 13 weeks">
 </picture>
 
-Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.
+Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, silver towers show 1–3 and blue towers show 4 or more. Height uses a capped logarithmic scale.
 <!-- CITY:END -->
 
-## My journey
+<h2 align="center">My Journey</h2>
 
 <img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
 
@@ -185,6 +186,6 @@ Each plot covers seven days. Read left to right, starting with the back row. Fla
 <p align="center"><a href="https://github.com/Chirag-vs-ds?tab=repositories">Browse all repositories</a></p>
 
 <p align="center">
-  <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing purple headphones"><br>
+  <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing silver headphones"><br>
   <a href="mailto:cs7112003@gmail.com">Email Chirag</a> · <a href="https://www.linkedin.com/in/chirag-sharma-743259375">LinkedIn</a> · <a href="https://github.com/Chirag-vs-ds">GitHub</a>
 </p>

@@ -87,22 +87,25 @@ def clip(value, limit):
 
 def player(repo):
     title, stack, description = details(repo)
-    body = rect(0, 0, 900, 174, "#13192f", 14)
+    body = rect(0, 0, 900, 174, "#0d1117", 14)
+    body += ('<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">'
+             '<rect width="1.5" height="1.5" fill="#677688"/></pattern></defs>'
+             '<rect x="690" y="12" width="194" height="150" fill="url(#dots)" opacity=".45"/>')
     body += '<g><animateTransform attributeName="transform" type="rotate" from="0 93 87" to="360 93 87" dur="9s" repeatCount="indefinite"/>'
     for radius in range(73, 24, -5):
-        body += f'<circle cx="93" cy="87" r="{radius}" fill="#090c21" stroke="#363751"/>'
-    body += '<path d="M93 87L33 48A71 71 0 0 1 55 27ZM93 87l60 39a71 71 0 0 1-22 21Z" fill="#a2b3ff" opacity=".16"/>'
-    body += '<circle cx="93" cy="87" r="28" fill="#b094ff"/><path d="M93 87V59a28 28 0 0 1 28 28Z" fill="#64edd8"/><circle cx="93" cy="87" r="5" fill="#0e1531"/></g>'
-    body += text(192, 39, "LATEST PUSH    /    " + repo["pushed_at"][:10], 17, "#74e8d9")
-    body += text(190, 83, clip(title, 24), 32, "#ffffff", 700)
-    body += text(192, 117, clip(description, 52), 17, "#d6dcf4", 400)
-    body += text(192, 148, clip(stack, 42), 18, "#c3adff")
+        body += f'<circle cx="93" cy="87" r="{radius}" fill="#070a0f" stroke="#3d4956"/>'
+    body += '<path d="M93 87L33 48A71 71 0 0 1 55 27ZM93 87l60 39a71 71 0 0 1-22 21Z" fill="#c4d0dc" opacity=".16"/>'
+    body += '<circle cx="93" cy="87" r="28" fill="#c4d0dc"/><path d="M93 87V59a28 28 0 0 1 28 28Z" fill="#94daff"/><circle cx="93" cy="87" r="5" fill="#070a0f"/></g>'
+    body += text(192, 39, "LATEST PUSH    /    " + repo["pushed_at"][:10], 17, "#e6edf3")
+    body += text(190, 83, clip(title, 24), 32, "#e6edf3", 700)
+    body += text(192, 117, clip(description, 52), 17, "#c4d0dc", 400)
+    body += text(192, 148, clip(stack, 42), 18, "#c4d0dc")
     for i in range(19):
         h = 11 + round(abs(math.sin(i * 1.16)) * 51)
         body += (f'<g transform="translate({724+8*i} 78)"><g>'
                  f'<animateTransform attributeName="transform" type="scale" values="1 .45;1 1;1 .45" '
                  f'dur="{1+i%5/4}s" repeatCount="indefinite"/>'
-                 + rect(0, -h//2, 4, h, "#65decd", 2) + '</g></g>')
+                 + rect(0, -h//2, 4, h, "#94daff", 2) + '</g></g>')
     return svg(900, 174, title, body)
 
 
@@ -126,10 +129,10 @@ def active_streak(days):
 
 
 def city(weeks, light):
-    bg, grid, ink, road = (("#eaf5ff", "#c1d8eb", "#193457", "#abc9e1") if light else
-                           ("#0e152e", "#242f50", "#e6eaff", "#354365"))
+    bg, grid, ink, road = (("#eef2f6", "#c6d0d9", "#273441", "#96a8b9") if light else
+                           ("#0d1117", "#252d36", "#e6edf3", "#3d4956"))
     body = rect(0, 0, 960, 666, bg, 16)
-    body += text(30, 40, "CHIRAG.OS   /   52 WEEKS", 18, ink)
+    body += text(30, 40, "CONTRIBUTION CITY   /   52 WEEKS", 18, ink)
     body += text(735, 40, f"{sum(n > 0 for _, n in weeks)} active weeks", 19, ink)
     # Each diagonal row spans 13 weeks. Week one is the back left plot.
     for row in range(4):
@@ -137,8 +140,8 @@ def city(weeks, light):
             x, y = 206 + 48*col - 43*row, 171 + col*8 + row*27
             first, count = weeks[row*13+col]
             h = 0 if not count else min(105, 17 + round(22*math.log2(count+1)))
-            roof, left, right = (("#54ebdc", "#2186a7", "#286295") if count <= 3 else
-                                 ("#c2a6ff", "#7554cd", "#473992"))
+            roof, left, right = (("#b7c6d3", "#728799", "#445768") if count <= 3 else
+                                 ("#e6edf3", "#6db6de", "#375e77"))
             body += f'<g transform="translate({x} {y})"><title>{first} · {count}</title>'
             body += f'<path fill="{grid}" d="M0 -14l38 7-30 18-38 -7Z"/>'
             if h:
@@ -148,17 +151,17 @@ def city(weeks, light):
                 for level in range(0, h-9, 9):
                     for j in range(4):
                         if (level + j + col) % 3:
-                            body += rect(-21+j*7, -h+10+j+level, 4, 3, "#fff2b4")
+                            body += rect(-21+j*7, -h+10+j+level, 4, 3, "#e6edf3")
                 body += f'<path d="M15 0v-{h-8}m8 {h-13}v-{h-8}" stroke="{roof}" opacity=".6"/>'
             body += '</g>\n'
     body += f'<path d="M48 278l615 103 168 -107" fill="none" stroke="{road}" stroke-width="9"/>'
-    for i, color in enumerate(["#ffab61", "#79ece4", "#ff9fd4"]):
+    for i, color in enumerate(["#94daff", "#94daff", "#ffffff"]):
         body += (f'<circle r="4" fill="{color}"><animateMotion path="M48 278l615 103 168 -107" '
                  f'dur="19s" begin="-{6*i}s" repeatCount="indefinite"/></circle>')
     body += text(30, 376, "Oldest at back left   /   Newest at front right", 17, ink)
     # The line uses the same 52 weeks as the towers, on a linear scale.
     peak = max(1, max(n for _, n in weeks))
-    accent = "#1464b5" if light else "#79dfff"
+    accent = "#296488" if light else "#94daff"
     body += text(30, 455, "Weekly activity", 24, ink)
     for level in (0, peak):
         y = 602 - 120 * level / peak
@@ -200,7 +203,7 @@ def generate(source, data, days, initial=False):
                '<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">\n'
                '  <img src="assets/city-light.svg" width="100%" alt="Weekly activity graph and 52 weeks of towers, grouped into four rows of 13 weeks">\n</picture>\n\n'
                'Each plot covers seven days. Read left to right, starting with the back row. '
-               'Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.')
+               'Flat plots are quiet weeks, silver towers show 1–3 and blue towers show 4 or more. Height uses a capped logarithmic scale.')
     source = replace_block(source, "CITY", summary)
     languages = Counter(r["language"] for r in repos if r["name"] != "prepai-study-platform" and r["language"])
     langs = " · ".join(f"{safe(k)} {v}" for k, v in languages.most_common())
