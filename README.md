@@ -1,12 +1,56 @@
+<img src="assets/banner.svg" width="100%" alt="A pixel-art neural network carrying pulses of light">
+
+<h1 align="center">Hi 👋, I'm Chirag Sharma</h1>
+<p align="center"><strong>AI/ML Engineer · Data Engineering · Full-Stack Software Developer</strong></p>
+<p align="center"><img src="assets/type.svg" width="510" alt="Building Real-World ML Systems"></p>
+
+<h2 align="center">🚀 About Me</h2>
+
+<img align="right" src="assets/orb.svg" width="36%" alt="Pixel-art Saturn with an orbiting moon">
+
+I'm a **B.Tech IT (Artificial Intelligence)** student based in Bhopal, graduating in **2027**.
+
+At **BHEL**, I worked on a search tool that helps people find answers in technical manuals and trace them back to the source pages.
+
+I like following a prediction all the way to the person who uses it. In [GrievanceAI](https://github.com/Chirag-vs-ds/GrievanceAI), that meant connecting a text classifier to a routing system and a dashboard for reviewing complaints.
+
+I'm open to **internships and entry-level roles** in AI/ML, data engineering and software development.
+
+<br clear="right">
+
+<h2 align="center">🤝 Connect</h2>
+
 <p align="center">
-  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
+  <a href="https://github.com/Chirag-vs-ds"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/chirag-sharma-743259375"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:cs7112003@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email Chirag"></a>
 </p>
 
-<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (Artificial Intelligence) · Class of 2027 · Open to internships and entry-level roles">
+<h2 align="center">💻 Tech Stack</h2>
 
-[Email me](mailto:cs7112003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chirag-sharma-743259375)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,opencv,fastapi,mysql,postgres,docker,git&amp;perline=8" width="440" alt="Python, scikit-learn, OpenCV, FastAPI, MySQL, PostgreSQL, Docker, Git"><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,vscode&amp;perline=7" width="384" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js, VS Code">
+</p>
 
-[Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
+<details>
+<summary>Explore my toolkit and animated workspace</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
+  <img width="100%" src="assets/studio-light.svg" alt="My toolkit · Python, SQL and TypeScript at the Midnight Developer Studio">
+</picture>
+
+| Area | Tools |
+| --- | --- |
+| 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
+| 🧠 Machine learning | scikit-learn, OpenCV, pandas, NumPy |
+| 🎙️ Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
+| 🗄️ APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
+| 🎨 Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
+| 🛠️ Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
+
+</details>
 
 <!-- PLAYER:START -->
 <a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
@@ -75,21 +119,42 @@
 
 </details>
 
-## What I work with
+<h2 align="center">📊 GitHub Stats</h2>
+
+<!-- RECENT:START -->
+| Active days | Current streak | Public projects | Stars | Forks |
+| :---: | :---: | :---: | :---: | :---: |
+| **17** | **2d** | **17 projects** | 0 | 0 |
+
+<sub>Activity from 2025-12-25 to 2026-12-23 based on public commits on default branches.</sub>
+
+Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1
+
+<sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>
+
+### Latest pushes
+
+| Project | What it does | Pushed (UTC) |
+| --- | --- | --- |
+| [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer)<br><sub>JavaScript</sub> | GitHub language charts and PDF portfolio exports | 2026-12-23 |
+| [BHEL KnowledgeGPT](https://github.com/Chirag-vs-ds/bhel-knowledge-gpt)<br><sub>Python</sub> | Document search with page citations and Hinglish answers | 2026-12-01 |
+| [Echoprep](https://github.com/Chirag-vs-ds/Echoprep)<br><sub>Batchfile</sub> | Speech transcription for mock interviews | 2026-11-25 |
+| [RecyclAR](https://github.com/Chirag-vs-ds/recyclar)<br><sub>HTML</sub> | Waste sorting with virtual objects in augmented reality | 2026-11-24 |
+| [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
+<!-- RECENT:END -->
+
+## Contribution City
+
+<!-- CITY:START -->
+**45 public commits on default branches** · 2025-12-25 to 2026-12-23
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
-  <img width="100%" src="assets/studio-light.svg" alt="My toolkit · Python, SQL and TypeScript at the Midnight Developer Studio">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img src="assets/city-light.svg" width="100%" alt="Weekly activity graph and 52 weeks of towers, grouped into four rows of 13 weeks">
 </picture>
 
-| Area | Tools |
-| --- | --- |
-| 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
-| 🧠 Machine learning | scikit-learn, OpenCV, pandas, NumPy |
-| 🎙️ Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
-| 🗄️ APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
-| 🎨 Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
-| 🛠️ Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
+Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.
+<!-- CITY:END -->
 
 ## My journey
 
@@ -106,40 +171,18 @@
 
 </details>
 
-## Contribution City
+<details>
+<summary>View my animated developer card</summary>
 
-<!-- CITY:START -->
-**45 public commits on default branches** · 2025-12-25 to 2026-12-23
+<p align="center">
+  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
-  <img src="assets/city-light.svg" width="100%" alt="52 weeks of activity, grouped into four rows of 13 weeks">
-</picture>
+<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (Artificial Intelligence) · Class of 2027 · Open to internships and entry-level roles">
 
-Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.
-<!-- CITY:END -->
+</details>
 
-## Public projects
-
-<!-- RECENT:START -->
-**17 active days** · Current streak within this window · **2d**
-
-**17 projects** · 0 stars · 0 forks
-
-Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1
-
-<sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>
-
-### Latest pushes
-
-| Project | What it does | Pushed (UTC) |
-| --- | --- | --- |
-| [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer)<br><sub>JavaScript</sub> | GitHub language charts and PDF portfolio exports | 2026-12-23 |
-| [BHEL KnowledgeGPT](https://github.com/Chirag-vs-ds/bhel-knowledge-gpt)<br><sub>Python</sub> | Document search with page citations and Hinglish answers | 2026-12-01 |
-| [Echoprep](https://github.com/Chirag-vs-ds/Echoprep)<br><sub>Batchfile</sub> | Speech transcription for mock interviews | 2026-11-25 |
-| [RecyclAR](https://github.com/Chirag-vs-ds/recyclar)<br><sub>HTML</sub> | Waste sorting with virtual objects in augmented reality | 2026-11-24 |
-| [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
-<!-- RECENT:END -->
+<p align="center"><a href="https://github.com/Chirag-vs-ds?tab=repositories">Browse all repositories</a></p>
 
 <p align="center">
   <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing purple headphones"><br>

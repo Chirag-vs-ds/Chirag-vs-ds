@@ -128,7 +128,7 @@ def active_streak(days):
 def city(weeks, light):
     bg, grid, ink, road = (("#eaf5ff", "#c1d8eb", "#193457", "#abc9e1") if light else
                            ("#0e152e", "#242f50", "#e6eaff", "#354365"))
-    body = rect(0, 0, 960, 410, bg, 16)
+    body = rect(0, 0, 960, 666, bg, 16)
     body += text(30, 40, "CHIRAG.OS   /   52 WEEKS", 18, ink)
     body += text(735, 40, f"{sum(n > 0 for _, n in weeks)} active weeks", 19, ink)
     # Each diagonal row spans 13 weeks. Week one is the back left plot.
@@ -156,7 +156,21 @@ def city(weeks, light):
         body += (f'<circle r="4" fill="{color}"><animateMotion path="M48 278l615 103 168 -107" '
                  f'dur="19s" begin="-{6*i}s" repeatCount="indefinite"/></circle>')
     body += text(30, 376, "Oldest at back left   /   Newest at front right", 17, ink)
-    return svg(960, 410, "Weekly activity. Each tower represents one active week.", body)
+    # The line uses the same 52 weeks as the towers, on a linear scale.
+    peak = max(1, max(n for _, n in weeks))
+    accent = "#1464b5" if light else "#79dfff"
+    body += text(30, 455, "Weekly activity", 24, ink)
+    for level in (0, peak):
+        y = 602 - 120 * level / peak
+        body += text(24, y + 6, str(level), 17, ink)
+        body += rect(75, y, 835, 1, road)
+    points = " ".join(f"{75 + i * 835 / 51:.1f},{602 - 120*n/peak:.1f}"
+                      for i, (_, n) in enumerate(weeks))
+    body += f'<polygon points="75,602 {points} 910,602" fill="{accent}" opacity=".12"/>'
+    body += f'<polyline points="{points}" stroke="{accent}" stroke-width="3" stroke-linejoin="round" fill="none"/>'
+    for i in (0, 13, 26, 39, 51):
+        body += text(round(42 + i * 825 / 51), 639, weeks[i][0].strftime("%b %y"), 17, ink)
+    return svg(960, 666, "Contribution City and weekly activity over 52 weeks", body)
 
 
 def replace_block(source, name, value):
@@ -184,15 +198,17 @@ def generate(source, data, days, initial=False):
     scope = "public commits on default branches" if initial else "contributions visible in GitHub’s calendar"
     summary = (f'**{sum(n for _, n in weeks)} {scope}** · {weeks[0][0]} to {max(days)}\n\n'
                '<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">\n'
-               '  <img src="assets/city-light.svg" width="100%" alt="52 weeks of activity, grouped into four rows of 13 weeks">\n</picture>\n\n'
+               '  <img src="assets/city-light.svg" width="100%" alt="Weekly activity graph and 52 weeks of towers, grouped into four rows of 13 weeks">\n</picture>\n\n'
                'Each plot covers seven days. Read left to right, starting with the back row. '
                'Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.')
     source = replace_block(source, "CITY", summary)
-    summary_days = f"**{sum(n > 0 for n in days.values())} active days** · Current streak within this window · **{active_streak(days)}d**"
     languages = Counter(r["language"] for r in repos if r["name"] != "prepai-study-platform" and r["language"])
     langs = " · ".join(f"{safe(k)} {v}" for k, v in languages.most_common())
     project_label = "project" if len(repos) == 1 else "projects"
-    recent = [summary_days, "", f'**{len(repos)} {project_label}** · {sum(r["stargazers_count"] for r in repos)} stars · {sum(r["forks_count"] for r in repos)} forks',
+    recent = ['| Active days | Current streak | Public projects | Stars | Forks |',
+              '| :---: | :---: | :---: | :---: | :---: |',
+              f'| **{sum(n > 0 for n in days.values())}** | **{active_streak(days)}d** | **{len(repos)} {project_label}** | {sum(r["stargazers_count"] for r in repos)} | {sum(r["forks_count"] for r in repos)} |',
+              '', f'<sub>Activity from {weeks[0][0]} to {max(days)} based on {scope}.</sub>',
               '', 'Primary languages by repository count · '+langs, '',
               '<sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>',
               '', '### Latest pushes', '', '| Project | What it does | Pushed (UTC) |', '| --- | --- | --- |']

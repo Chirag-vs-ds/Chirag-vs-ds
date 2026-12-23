@@ -26,8 +26,9 @@ class ProfileTests(TestCase):
     def test_deterministic_and_curated(self):
         first = app.generate(README, [REPO], DAYS)
         self.assertEqual(first, app.generate(first["README.md"], [REPO], DAYS))
-        for text in (README.split('## Featured projects')[1].split('## Contribution City')[0],
-                     README.split('<!-- RECENT:END -->')[1]):
+        for text in (README.split('<!-- PLAYER:START -->')[0],
+                     README.split('## Featured projects')[1].split('<!-- RECENT:START -->')[0],
+                     README.split('<!-- CITY:END -->')[1]):
             self.assertIn(text, first['README.md'])
 
     def test_filter_and_escape(self):
