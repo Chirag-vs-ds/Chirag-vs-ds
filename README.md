@@ -1,69 +1,71 @@
-# Hi, I'm Chirag Sharma
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
+  <img width="100%" src="assets/studio-light.svg" alt="Chirag Sharma at the Midnight Developer Studio · Applied AI and software development">
+</picture>
 
-**AI/ML Engineer · Data Engineering · Full-Stack Software Developer**
+# Hi 👋, I'm Chirag Sharma
 
-I build practical, end-to-end systems that turn data, machine learning, and modern web technologies into usable software—from grounded RAG assistants and NLP pipelines to real-time desktop tools, interactive analytics apps, and full-stack platforms.
+I build software that helps people search manuals, route complaints and explore data. I’m studying **Information Technology (AI) at MITS Gwalior**, graduating in **2027**.
 
-[GitHub](https://github.com/Chirag-vs-ds) · [Email](mailto:cs7112003@gmail.com)
+Open to internships and entry-level roles in **AI/ML, data engineering and software development**.
 
----
+[Email me](mailto:cs7112003@gmail.com) · [Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
 
-## About Me
+<img src="assets/terminal.svg" width="100%" alt="I work with scikit-learn, FastAPI and document search.">
 
-- Focused on **AI/ML engineering**, **data pipelines**, and **full-stack software development**.
-- Experienced taking projects from data preprocessing and model training through **FastAPI/Flask APIs**, **SQL databases**, and **React / Next.js / Streamlit** interfaces.
-- Committed to practical engineering fundamentals: reproducible pipelines, grounded LLM outputs with citations, privacy-conscious local inference, authentication, and automated testing.
-- Built applied ML and software projects spanning civic tech, enterprise knowledge management, developer tooling, healthcare analytics, computer vision, and WebXR.
-- Open to **AI/ML**, **Data Engineering**, and **Software Developer** internships and full-time roles.
+<!-- PLAYER:START -->
+<a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
+<!-- PLAYER:END -->
 
----
+## Featured projects
 
-## Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/GrievanceAI"><img src="assets/grievance.svg" alt="GrievanceAI repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/GrievanceAI">GrievanceAI</a></strong></p>
+<p>Classifies fictional complaints into six categories and flags uncertain cases for human review. Track a case from submission to the admin audit log.</p>
+<sub>scikit-learn · FastAPI · MySQL · Next.js</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/bhel-knowledge-gpt"><img src="assets/knowledge.svg" alt="BHEL KnowledgeGPT repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/bhel-knowledge-gpt">BHEL KnowledgeGPT</a></strong></p>
+<p>Finds answers in technical manuals and links each response to its source pages. Supports voice questions and replies in Hinglish.</p>
+<sub>ChromaDB · React · FastAPI · RAG</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/explorer.svg" alt="GitHub Profile Explorer repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/github-profile-explorer">GitHub Profile Explorer</a></strong> · <a href="https://chirag-vs-ds.github.io/github-profile-explorer/">Demo ↗</a></p>
+<p>Compares repositories by primary language and exports a multi-page PDF portfolio directly in the browser.</p>
+<sub>JavaScript · Chart.js · jsPDF</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/InterviewCopilot"><img src="assets/practice.svg" alt="InterviewCopilot repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/InterviewCopilot">InterviewCopilot</a></strong></p>
+<p>Transcribes mock interview questions on the CPU and streams practice answers using résumé details the user confirms.</p>
+<sub>Python · faster-whisper · Gemini · Qt</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/recyclar"><img src="assets/recycle.svg" alt="RecyclAR repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/recyclar">RecyclAR</a></strong> · <a href="https://chirag-vs-ds.github.io/recyclar/RecyclAR_Demo.html">Demo ↗</a></p>
+<p>Places virtual recycling bins on a real surface. Players sort six objects and get feedback with each choice. Live AR requires a compatible Android device.</p>
+<sub>WebXR · Three.js · JavaScript</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Chirag-vs-ds/women-safety-AI"><img src="assets/safety.svg" alt="Women Safety AI repository" width="100%"></a>
+<p><strong><a href="https://github.com/Chirag-vs-ds/women-safety-AI">Women Safety AI</a></strong></p>
+<p>Maps historical crime data and prepares a WhatsApp SOS link. A visualization prototype with no guarantee of personal safety.</p>
+<sub>Streamlit · Folium · pandas</sub>
+</td>
+</tr>
+</table>
 
-### [GrievanceAI](https://github.com/Chirag-vs-ds/GrievanceAI)
-*Full-stack AI grievance classification, tracking, and administration prototype*
-
-- **Highlights:** Classifies free-text complaints across six categories using TF-IDF (unigrams/bigrams) and balanced Logistic Regression with top-three class scores and manual-review thresholds; provides illustrative department routing, rule-based priority, MySQL-backed tracking IDs, an admin analytics dashboard, and filterable audit logs.
-- **Security & Architecture:** Next.js frontend proxying `/api/*` to FastAPI with Argon2id password hashing, signed JWTs in HttpOnly cookies, revocable database sessions, trusted-origin checks, and login throttling.
-- **Stack:** `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS 4` · `Recharts` · `Python` · `FastAPI` · `SQLAlchemy` · `MySQL 8.0` · `scikit-learn` · `Joblib` · `Argon2id` · `PyJWT`
-
-### [BHEL Enterprise KnowledgeGPT](https://github.com/Chirag-vs-ds/bhel-knowledge-gpt)
-*Enterprise Retrieval-Augmented Generation (RAG) knowledge management assistant*
-
-- **Highlights:** Ingests PDF, DOCX, TXT, and MD documents with section-aware chunking into ChromaDB; answers natural-language queries with grounded re-ranked excerpts and clickable page citations; supports auto-detected Hinglish replies, SSE streaming, voice STT (Whisper/Gemini) with browser TTS, suggested training questions, and usage analytics.
-- **Deployment & LLMs:** Containerized with Docker Compose and configurable across Gemini, OpenAI, and local Ollama models (with excerpt-only fallback when no LLM key is configured).
-- **Stack:** `Python` · `FastAPI` · `React 18` · `TypeScript` · `Vite` · `ChromaDB` · `Sentence Transformers` · `PyMuPDF` · `python-docx` · `OpenAI` · `Gemini` · `Ollama` · `Docker`
-
-### [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)
-*Local-first Windows desktop assistant for real-time interview practice*
-
-- **Highlights:** Captures system audio via WASAPI loopback, resamples to 16 kHz with `soxr`, segments utterances using WebRTC VAD, transcribes locally on CPU with `faster-whisper` (`int8`), and streams tailored Gemini answers into a resizable always-on-top floating Qt overlay.
-- **Privacy & Engineering:** Extracts confirmed facts locally from PDF/DOCX resumes with selective per-question context and anti-hallucination placeholders; stores API keys in Windows Credential Manager via `keyring`; emits content-free monotonic JSON latency metrics with automated `pytest` coverage.
-- **Stack:** `Python 3.11` · `PySide6 (Qt)` · `faster-whisper` · `PyAudioWPatch` · `WebRTC VAD` · `soxr` · `NumPy` · `Google GenAI SDK` · `keyring` · `pypdf` · `python-docx` · `pytest`
-
-### [RecyclAR](https://github.com/Chirag-vs-ds/recyclar) · [Live Demo](https://chirag-vs-ds.github.io/recyclar/RecyclAR_Demo.html)
-*Browser-based WebXR augmented reality waste-sorting application*
-
-- **Highlights:** Uses WebXR `hit-test` and `dom-overlay` for horizontal surface detection on ARCore-compatible Android Chrome; renders procedural low-poly 3D wet/dry waste bins and six sortable items with touch raycasting, instant feedback, scoring (up to 60 points), restart/reposition/exit controls, and unit-tested pure JS game rules.
-- **Deployment:** Zero build step and zero backend dependencies, deployed via GitHub Pages.
-- **Stack:** `JavaScript (ES Modules)` · `HTML5` · `CSS3` · `Three.js` · `WebXR` · `GitHub Pages` · `Node.js`
-
-### [Women Safety AI](https://github.com/Chirag-vs-ds/women-safety-AI)
-*Location-aware safety risk prediction and emergency alert dashboard*
-
-- **Highlights:** Combines a trained `RandomForestClassifier` (latitude, longitude, hour, weekday) with state-level crime dataset lookups to classify **Safe**, **Medium Risk**, and **High Risk** areas; integrates live geolocation, Nominatim reverse geocoding, interactive Folium heatmaps, and one-click WhatsApp SOS alert link generation.
-- **Stack:** `Python` · `Streamlit` · `scikit-learn` · `pandas` · `Joblib` · `Folium` · `streamlit-folium` · `Geopy`
-
-### [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer) · [Live Demo](https://chirag-vs-ds.github.io/github-profile-explorer/)
-*Client-side GitHub profile analytics dashboard and PDF portfolio report generator*
-
-- **Highlights:** Searches public GitHub profiles with input validation and stale-request cancellation; paginates up to 100 repositories per page with star/update sorting; visualizes primary language distribution with Chart.js; generates multi-page downloadable PDF portfolio reports (jsPDF + AutoTable); handles rate limits and retries; backed by 31 Node.js regression tests.
-- **Deployment:** Frontend-only static web app calling the GitHub REST API directly, hosted on GitHub Pages.
-- **Stack:** `JavaScript` · `HTML5` · `CSS3` · `GitHub REST API` · `Chart.js` · `jsPDF` · `jsPDF-AutoTable` · `GitHub Pages`
-
----
-
-## More Public Projects
+<details>
+<summary>Explore eight more projects</summary>
 
 | Project | Domain | Summary | Tech Stack |
 | --- | --- | --- | --- |
@@ -76,55 +78,61 @@ I build practical, end-to-end systems that turn data, machine learning, and mode
 | [Fake News Detection ML](https://github.com/Chirag-vs-ds/fake-news-detection-ml) | NLP / ML | Compares Logistic Regression, Decision Tree, Gradient Boosting, and Random Forest using TF-IDF (~45K articles) | Python, scikit-learn, pandas, Matplotlib, Seaborn |
 | [F1 Winner Predictor](https://github.com/Chirag-vs-ds/F1-winner-prediction1) | ML / Web | Flask web application predicting Grand Prix winners from historical driver, constructor, and track features | Python, Flask, scikit-learn, HTML/CSS, Bootstrap |
 
----
+</details>
 
-## Technical Skills
+## What I work with
 
-| Category | Verified Technologies |
+| Area | Tools |
 | --- | --- |
-| **Languages** | Python, TypeScript, JavaScript, SQL, Java, HTML5, CSS3 |
-| **AI / ML & NLP** | scikit-learn, TF-IDF, Classification & Regression, Recommender Systems (SVD), RAG, Sentence Transformers, ChromaDB, LangChain, faster-whisper, WebRTC VAD, OpenCV, Google Gemini API, OpenAI API, Ollama |
-| **Backend & APIs** | FastAPI, Flask, Pydantic, SQLAlchemy, Uvicorn, REST APIs, Server-Sent Events (SSE), Argon2id, JWT Auth |
-| **Frontend & Visualization** | Next.js, React, Vite, Tailwind CSS, Streamlit, Recharts, Chart.js, Folium, Three.js, WebXR, PySide6 (Qt) |
-| **Data & Databases** | pandas, NumPy, Matplotlib, Seaborn, MySQL, PostgreSQL, SQLite, Jupyter Notebook, PyMuPDF, pypdf, python-docx |
-| **Tooling & Testing** | Docker, Docker Compose, Git, GitHub, GitHub Pages, pytest, Node.js test runner, VS Code |
+| Languages | Python, SQL, TypeScript, JavaScript, Java |
+| Machine learning | scikit-learn, OpenCV, pandas, NumPy |
+| Document search & speech | Sentence Transformers, ChromaDB, LangChain, Gemini, Whisper |
+| APIs & data | FastAPI, Flask, SQLAlchemy, MySQL, PostgreSQL |
+| Interfaces | React, Next.js, Tailwind CSS, Streamlit, Three.js |
+| Testing & delivery | pytest, Node.js test runner, Git, Docker, GitHub Pages |
 
----
+## My journey
 
-## GitHub Analytics & Contributions
+**2023** · Started my B.Tech at MITS Gwalior<br>
+**Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
+**BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
+**Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
+**2027** · Expected graduation
+
+## Contribution City
+
+<!-- CITY:START -->
+**45 public commits on default branches** · 2025-12-25 to 2026-12-23
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img src="assets/city-light.svg" width="100%" alt="52 weeks of activity, grouped into four rows of 13 weeks">
+</picture>
+
+Each plot covers seven days. Read left to right, starting with the back row. Flat plots are quiet weeks, teal towers show 1–3 and purple towers show 4 or more. Height uses a capped logarithmic scale.
+<!-- CITY:END -->
+
+## Public projects
+
+<!-- RECENT:START -->
+**17 projects** · 0 stars · 0 forks
+
+Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1
+
+<sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>
+
+### Latest pushes
+
+| Project | What it does | Pushed (UTC) |
+| --- | --- | --- |
+| [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer)<br><sub>JavaScript</sub> | GitHub language charts and PDF portfolio exports | 2026-12-23 |
+| [BHEL KnowledgeGPT](https://github.com/Chirag-vs-ds/bhel-knowledge-gpt)<br><sub>Python</sub> | Document search with page citations and Hinglish answers | 2026-12-01 |
+| [Echoprep](https://github.com/Chirag-vs-ds/Echoprep)<br><sub>Batchfile</sub> | Speech transcription for mock interviews | 2026-11-25 |
+| [RecyclAR](https://github.com/Chirag-vs-ds/recyclar)<br><sub>HTML</sub> | Waste sorting with virtual objects in augmented reality | 2026-11-24 |
+| [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
+<!-- RECENT:END -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chirag-vs-ds&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chirag-vs-ds&theme=default" />
-    <img alt="Chirag Sharma's GitHub profile summary and contributions chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chirag-vs-ds&theme=default" width="100%" />
-  </picture>
+  <img src="assets/sleep.svg" width="250" alt="A sleeping black cat wearing purple headphones"><br>
+  <a href="mailto:cs7112003@gmail.com">Email Chirag</a> · <a href="https://github.com/Chirag-vs-ds">GitHub</a>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chirag-vs-ds&show_icons=true&hide_border=true&hide_rank=true&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Chirag-vs-ds&show_icons=true&hide_border=true&hide_rank=true&theme=default" />
-    <img alt="Chirag Sharma's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Chirag-vs-ds&show_icons=true&hide_border=true&hide_rank=true&theme=default" height="165" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chirag-vs-ds&layout=compact&hide_border=true&exclude_repo=prepai-study-platform&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chirag-vs-ds&layout=compact&hide_border=true&exclude_repo=prepai-study-platform&theme=default" />
-    <img alt="Chirag Sharma's Top Languages (excluding vendored virtual environment)" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chirag-vs-ds&layout=compact&hide_border=true&exclude_repo=prepai-study-platform&theme=default" height="165" />
-  </picture>
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img alt="Chirag Sharma's GitHub contribution calendar" src="https://ghchart.rshah.org/2ea44f/Chirag-vs-ds" width="100%" />
-</p>
-
-<sub>Language breakdown excludes <code>prepai-study-platform</code> because that repository contains a committed Python virtual environment that distorts repository-level language stats.</sub>
-
----
-
-## Connect
-
-- **GitHub:** [github.com/Chirag-vs-ds](https://github.com/Chirag-vs-ds)
-- **Email:** [cs7112003@gmail.com](mailto:cs7112003@gmail.com)
