@@ -2,7 +2,7 @@
   <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
 </p>
 
-<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) · Class of 2027 · Open to internships and entry-level roles">
+<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (Artificial Intelligence) · Class of 2027 · Open to internships and entry-level roles">
 
 [Email me](mailto:cs7112003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chirag-sharma-743259375)
 
@@ -98,7 +98,7 @@
 <details>
 <summary>Read the timeline</summary>
 
-**2023** · Started my B.Tech in IT (AI)<br>
+**2023** · Started my B.Tech in IT (Artificial Intelligence)<br>
 **Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
 **BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
 **Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
