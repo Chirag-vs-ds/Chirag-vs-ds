@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. Aspiring Data Scientist &amp; Machine Learning Engineer.">
+  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. AI/ML Engineer · Data Engineering · Full-Stack Software Developer.">
 </p>
 
 <img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) · Class of 2027 · Open to internships and entry-level roles">
