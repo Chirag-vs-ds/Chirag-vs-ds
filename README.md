@@ -1,17 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
-  <img width="100%" src="assets/studio-light.svg" alt="Chirag Sharma at the Midnight Developer Studio · Applied AI and software development">
-</picture>
+<p align="center">
+  <img src="assets/terminal.svg" width="460" alt="Hi 👋, I'm Chirag Sharma. Building Real-World ML Systems. Aspiring Data Scientist &amp; Machine Learning Engineer.">
+</p>
 
-# Hi 👋, I'm Chirag Sharma
-
-I build tools for searching technical manuals, routing complaints and exploring public data. I’m a **B.Tech IT (AI) student at MITS Gwalior** looking for opportunities in applied AI, data engineering and software development.
-
-<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) at MITS Gwalior · Class of 2027 · Open to internships and entry-level roles">
+<img src="assets/identity.svg" width="100%" alt="Chirag Sharma · B.Tech IT (AI) · Class of 2027 · Open to internships and entry-level roles">
 
 [Email me](mailto:cs7112003@gmail.com) · [Featured projects](#featured-projects) · [Contribution City](#contribution-city) · [All repositories](https://github.com/Chirag-vs-ds?tab=repositories)
-
-<img src="assets/terminal.svg" width="100%" alt="I work with scikit-learn, FastAPI and document search.">
 
 <!-- PLAYER:START -->
 <a href="https://github.com/Chirag-vs-ds/github-profile-explorer"><img src="assets/vinyl.svg" width="100%" alt="Latest project push · GitHub Profile Explorer"></a>
@@ -82,6 +75,11 @@ I build tools for searching technical manuals, routing complaints and exploring 
 
 ## What I work with
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg">
+  <img width="100%" src="assets/studio-light.svg" alt="My toolkit · Python, SQL and TypeScript at the Midnight Developer Studio">
+</picture>
+
 | Area | Tools |
 | --- | --- |
 | 💻 Languages | Python, SQL, TypeScript, JavaScript, Java |
@@ -93,12 +91,12 @@ I build tools for searching technical manuals, routing complaints and exploring 
 
 ## My journey
 
-<img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech at MITS Gwalior · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
+<img src="assets/journey.svg" width="100%" alt="2023–2027 B.Tech · Machine learning · BHEL document retrieval internship · Full-stack applications · Expected graduation in 2027">
 
 <details>
 <summary>Read the timeline</summary>
 
-**2023** · Started my B.Tech at MITS Gwalior<br>
+**2023** · Started my B.Tech in IT (AI)<br>
 **Machine learning** · Built prediction models and explored how class imbalance affects evaluation<br>
 **BHEL internship** · Worked on document retrieval and source citations for technical questions<br>
 **Full-stack development** · Connected classifiers to APIs, databases and review dashboards<br>
