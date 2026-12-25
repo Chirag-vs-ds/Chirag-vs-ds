@@ -125,11 +125,11 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 <!-- RECENT:START -->
 | Active days | Current streak | Public projects | Stars | Forks |
 | :---: | :---: | :---: | :---: | :---: |
-| **20** | **3d** | **17 projects** | 0 | 0 |
+| **21** | **4d** | **18 projects** | 0 | 0 |
 
-<sub>Activity from 2025-12-26 to 2026-12-24 based on contributions visible in GitHub’s calendar.</sub>
+<sub>Activity from 2025-12-27 to 2026-12-25 based on contributions visible in GitHub’s calendar.</sub>
 
-Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 1 · Batchfile 1 · HTML 1 · TypeScript 1
+Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 2 · Batchfile 1 · HTML 1 · TypeScript 1
 
 <sub>Excludes forks, archived repositories and this profile. Language counts skip PrepAI because it includes a virtual environment.</sub>
 
@@ -137,17 +137,17 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
 
 | Project | What it does | Pushed (UTC) |
 | --- | --- | --- |
-| [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer)<br><sub>JavaScript</sub> | GitHub language charts and PDF portfolio exports | 2026-12-23 |
+| [GitHub Profile Explorer](https://github.com/Chirag-vs-ds/github-profile-explorer)<br><sub>JavaScript</sub> | GitHub language charts and PDF portfolio exports | 2026-12-25 |
+| [black-hole-simulator](https://github.com/Chirag-vs-ds/black-hole-simulator)<br><sub>JavaScript</sub> | View repository | 2026-12-24 |
 | [BHEL KnowledgeGPT](https://github.com/Chirag-vs-ds/bhel-knowledge-gpt)<br><sub>Python</sub> | Document search with page citations and Hinglish answers | 2026-12-01 |
 | [Echoprep](https://github.com/Chirag-vs-ds/Echoprep)<br><sub>Batchfile</sub> | Speech transcription for mock interviews | 2026-11-25 |
 | [RecyclAR](https://github.com/Chirag-vs-ds/recyclar)<br><sub>HTML</sub> | Waste sorting with virtual objects in augmented reality | 2026-11-24 |
-| [InterviewCopilot](https://github.com/Chirag-vs-ds/InterviewCopilot)<br><sub>Python</sub> | Local transcription and streamed practice answers | 2026-11-24 |
 <!-- RECENT:END -->
 
 <h2 align="center">Contribution City</h2>
 
 <!-- CITY:START -->
-**69 contributions visible in GitHub’s calendar** · 2025-12-26 to 2026-12-24
+**77 contributions visible in GitHub’s calendar** · 2025-12-27 to 2026-12-25
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
