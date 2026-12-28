@@ -127,7 +127,7 @@ I'm open to **internships and entry-level roles** in AI/ML, data engineering and
 | :---: | :---: | :---: | :---: | :---: |
 | **21** | **0d** | **18 projects** | 1 | 0 |
 
-<sub>Activity from 2025-12-29 to 2026-12-27 based on contributions visible in GitHub’s calendar.</sub>
+<sub>Activity from 2025-12-30 to 2026-12-28 based on contributions visible in GitHub’s calendar.</sub>
 
 Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaScript 2 · Batchfile 1 · HTML 1 · TypeScript 1
 
@@ -147,7 +147,7 @@ Primary languages by repository count · Python 7 · Jupyter Notebook 5 · JavaS
 <h2 align="center">Contribution City</h2>
 
 <!-- CITY:START -->
-**77 contributions visible in GitHub’s calendar** · 2025-12-29 to 2026-12-27
+**72 contributions visible in GitHub’s calendar** · 2025-12-30 to 2026-12-28
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
